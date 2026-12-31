@@ -1,7 +1,6 @@
 # Games by Shaurya
 
-- Inkfall (flagship, test build): `inkfall/`
-- Stable pre-test build: branch/tag `inkfall-stable`
+- Inkfall (flagship): `inkfall/`
 - Null Surge: `null-surge/`
 - Mongor: `mongor/`
 - Ruinguard: `ruinguard/`
